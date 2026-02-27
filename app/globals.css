@@ -1,0 +1,13 @@
+@config "../tailwind.config.ts";
+@import "tailwindcss";
+
+:root {
+  --background: #ecf0ef;
+  --foreground: #0b1a14;
+}
+
+body {
+  background: #ecf0ef;
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
